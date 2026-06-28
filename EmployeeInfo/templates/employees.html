@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Employee Management</h1>
+
+    <a href="/" class="btn">+ Add Employee</a>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Employee ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Designation</th>
+                <th>Salary</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        {% for emp in employees %}
+        <tr>
+            <td>{{ emp['Employee ID'] }}</td>
+            <td>{{ emp['Name'] }}</td>
+            <td>{{ emp['Department'] }}</td>
+            <td>{{ emp['Designation'] }}</td>
+            <td>₹ {{ emp['Salary'] }}</td>
+            <td>{{ emp['Email'] }}</td>
+        </tr>
+        {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</body>
+</html>

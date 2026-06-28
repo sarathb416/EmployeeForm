@@ -1,0 +1,50 @@
+[
+    {
+        "Employee ID": "1969155",
+        "Name": "Sarath",
+        "Department": "IT",
+        "Designation": "Sr software Engineer",
+        "Salary": "60000",
+        "Email": "sarath@gmail.com"
+    },
+    {
+        "Employee ID": "1969157",
+        "Name": "Dhanvin",
+        "Department": "HR",
+        "Designation": "Manager",
+        "Salary": "70000",
+        "Email": "dhanvin@gmail.com"
+    },
+    {
+        "Employee ID": "645822",
+        "Name": "Sai",
+        "Department": "Sales",
+        "Designation": "Sr Manager",
+        "Salary": "60000",
+        "Email": "sai@gmail.com"
+    },
+    {
+        "Employee ID": "201061",
+        "Name": "Alekhya",
+        "Department": "IT",
+        "Designation": "Manager",
+        "Salary": "70000",
+        "Email": "alekhya@gmail.com"
+    },
+    {
+        "Employee ID": "117658",
+        "Name": "Gowtham",
+        "Department": "IT",
+        "Designation": "Datascience",
+        "Salary": "50000",
+        "Email": "gowtham@gmail.com"
+    },
+    {
+        "Employee ID": "235674",
+        "Name": "John",
+        "Department": "Finance",
+        "Designation": "Software Engineer",
+        "Salary": "50000",
+        "Email": "John@yahoo.com"
+    }
+]
